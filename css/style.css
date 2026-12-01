@@ -519,6 +519,40 @@ h1, h2, h3, h4 {
   padding: 0.05em 0.08em 0 0;
 }
 
+.campaign-record {
+  margin: 1.6rem 0 0;
+  padding: 1rem 1.2rem;
+  border-top: 1px solid var(--rule);
+  background: rgba(0, 0, 0, 0.03);
+}
+
+.campaign-record dt {
+  font-family: "Cinzel", serif;
+  font-size: 0.75rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--gold);
+  margin-top: 0.8rem;
+}
+
+.campaign-record dt:first-child {
+  margin-top: 0;
+}
+
+.campaign-record dd {
+  margin: 0.15rem 0 0;
+  font-size: 0.95rem;
+}
+
+.campaign-section.campaign-aftermath p:first-of-type::first-letter {
+  font-family: inherit;
+  font-size: inherit;
+  color: inherit;
+  float: none;
+  line-height: inherit;
+  padding: 0;
+}
+
 /* ---------- Footer ---------- */
 
 .site-footer {

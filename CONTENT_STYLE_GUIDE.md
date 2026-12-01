@@ -16,6 +16,10 @@ Setting name: "Oathmark" is the ruleset's name, not the land's. The in-fiction l
 - Srath-Sidhean's garrisons are hidden, not built up as visible forts: woven into high boughs, sheltered behind waterfalls, delved into rock — never a conspicuous structure. Reach for this imagery whenever elf soldiers are described mustering or being drawn from a holding.
 - **Sobekin**: Rabanastre's crocodile-ogre levies (Nile-croc ogre-men, raised on the riverside flats). Gloss the word on first use in an entry.
 - **Eachy**: semi-aquatic mountain lake trolls with stony skin. Innsjøkongen, the Lake King, is one; his kin fight for Iceholme under the Battle 5 alliance.
+- **The Grainshires**: quasi-independent plains shires between the great powers; shrewd, mercantile, kept free by trade deals and grain exports.
+- **Ravendale**: a Grainshire town whose fields thrived through the famine, kept by a witch coven (a matriarch and her acolytes) at a ring of standing stones north of the walls. Held by Iceholme since the Ravendale Harvest (Year 200, Autumn); unique territory.
+- **Mawkins**: Ravendale's villagers turned half to plant (leaves, corn, pumpkin heads), silent, fighting for the coven. Named in-story by a Rabanastre teamster after the country word for a scarecrow; lowercase "mawkins" in prose.
+- **The Avatar of the Harvest**: the coven's great wicker man, straw-stuffed and taller than a palisade. In prose usually "the wicker man". Stilled when the matriarch died.
 
 ## Rules
 
